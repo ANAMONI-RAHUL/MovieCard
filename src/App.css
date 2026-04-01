@@ -1,0 +1,18 @@
+.app {
+  text-align: center;
+  background-color: #111827;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.movie-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
